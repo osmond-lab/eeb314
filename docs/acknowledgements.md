@@ -6,7 +6,7 @@ I'm also very grateful to [Leithen M'Gonigle](https://www.sfu.ca/biology/faculty
 
 Thanks also to [Ailene McPherson](https://amacp.github.io/) who, along with Sally and Leithen, continues to help me teach this course and inspires me to become a better teacher.
 
-Thanks are also due to all the course TAs over the years: [Puneeth Deraje](https://osmond-lab.github.io/people.html), [Chris Carlson](https://osmond-lab.github.io/people.html), and [Erik Curtis](https://krkosek.eeb.utoronto.ca/people/).
+Thanks are also due to all the course TAs over the years: [Puneeth Deraje](https://osmond-lab.github.io/people.html), [Chris Carlson](https://osmond-lab.github.io/people.html), and [Erik Curtis](https://krkosek.eeb.utoronto.ca/people/), and [Mete Yuksel](https://osmond-lab.github.io/people.html).
  
 And you wouldn't be reading this without the help of [Tom Ouellette](https://tomouellette.github.io/) who did an amazing job creating this website as a course development TA.
 

@@ -26,9 +26,9 @@ You'll do the final project in two parts.
 	- Max 2500 words (5000 for grad students)
 	- [Example](final_project/partII_example.md)
 
-!!! info "Class presentations"
+!!! info "Mini-conference"
 
-    Grad students will also present their final project in class. Everyone may be asked to give a 2m lightning presentation on part 1.
+    In the final lab session, we will have a mini-conference to showcase the wide variety of models built and analyzed in your final projects. Grad students will give 15 minute presentations and everyone else will take part in a poster fair. This will count for 5%, incoporated into your part 2 mark.
 
 !!! tip 
 
